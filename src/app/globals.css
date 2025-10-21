@@ -8,6 +8,9 @@
   --color-3: 270 100% 63%;
   --color-4: 280 100% 63%;
   --color-5: 290 100% 63%;
+  --primary: 270 100% 63%;
+  --muted: 0 0% 20%;
+  --border: 0 0% 30%;
 }
 
 @theme inline {
@@ -21,6 +24,9 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --primary: 270 100% 63%;
+    --muted: 0 0% 20%;
+    --border: 0 0% 30%;
   }
 }
 

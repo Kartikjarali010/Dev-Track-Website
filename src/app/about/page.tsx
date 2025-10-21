@@ -12,14 +12,14 @@ export default function About() {
                     <div className="text-white space-y-6 text-lg">
                         <p>
                             Welcome to Dev Track Club, where developers come together to learn,
-                            collaborate, and build amazing projects. We're a community-driven
+                            collaborate, and build amazing projects. We&apos;re a community-driven
                             organization focused on fostering growth and innovation in the tech space.
                         </p>
                         <p>
                             Our mission is to provide a platform for developers of all skill levels
                             to connect, share knowledge, and work on exciting projects together.
-                            Whether you're a beginner just starting your coding journey or an
-                            experienced developer looking to mentor others, there's a place for you here.
+                            Whether you&apos;re a beginner just starting your coding journey or an
+                            experienced developer looking to mentor others, there&apos;s a place for you here.
                         </p>
                         <p>
                             Join us for regular meetups, hackathons, workshops, and networking events

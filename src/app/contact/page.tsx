@@ -14,7 +14,7 @@ export default function Contact() {
                             <div>
                                 <h3 className="text-xl font-semibold mb-2">Get in Touch</h3>
                                 <p className="text-violet-200">
-                                    Have questions about our club or want to join? We'd love to hear from you!
+                                    Have questions about our club or want to join? We&apos;d love to hear from you!
                                 </p>
                             </div>
                             <div>

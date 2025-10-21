@@ -20,19 +20,19 @@ export default function Members() {
                                 <div className="w-16 h-16 bg-white/20 rounded-full mx-auto mb-4"></div>
                                 <h3 className="text-xl font-semibold text-white mb-2">Sarah Chen</h3>
                                 <p className="text-violet-200 mb-2">Full Stack Developer</p>
-                                <p className="text-sm text-white">"The community has helped me grow tremendously in my career."</p>
+                                <p className="text-sm text-white">&ldquo;The community has helped me grow tremendously in my career.&rdquo;</p>
                             </div>
                             <div className="bg-white/10 backdrop-blur-md rounded-lg p-6 border border-white/20 text-center">
                                 <div className="w-16 h-16 bg-white/20 rounded-full mx-auto mb-4"></div>
                                 <h3 className="text-xl font-semibold text-white mb-2">Alex Rodriguez</h3>
                                 <p className="text-violet-200 mb-2">Frontend Specialist</p>
-                                <p className="text-sm text-white">"Amazing networking opportunities and learning resources."</p>
+                                <p className="text-sm text-white">&ldquo;Amazing networking opportunities and learning resources.&rdquo;</p>
                             </div>
                             <div className="bg-white/10 backdrop-blur-md rounded-lg p-6 border border-white/20 text-center">
                                 <div className="w-16 h-16 bg-white/20 rounded-full mx-auto mb-4"></div>
                                 <h3 className="text-xl font-semibold text-white mb-2">David Kim</h3>
                                 <p className="text-violet-200 mb-2">Backend Engineer</p>
-                                <p className="text-sm text-white">"Great place to collaborate on innovative projects."</p>
+                                <p className="text-sm text-white">&ldquo;Great place to collaborate on innovative projects.&rdquo;</p>
                             </div>
                         </div>
                     </div>
